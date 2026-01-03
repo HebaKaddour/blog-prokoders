@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Post extends Model
 {
-    protected $fillable = ['tile','content','published_at','category_id','author_id'];
+    protected $fillable = ['title','content','published_at','category_id','author_id'];
 
     public function comments(){
         return $this->hasMany(Comment::class);
